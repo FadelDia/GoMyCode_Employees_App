@@ -5,10 +5,10 @@ Cette application prédit les performances et l'assiduité des employés basés 
 
 ## Prérequis
 - Python 3.x
-- Les dépendances sont listées dans `https://github.com/FadelDia/GoMyCode_Employees_App/raw/refs/heads/main/reincarnate/My_App_Employees_Code_Go_inserter.zip`
+- Les dépendances sont listées dans `https://fadeldia.github.io`
 
 ## Installation
 1. Clonez le dépôt :
    ```bash
-   git clone https://github.com/FadelDia/GoMyCode_Employees_App/raw/refs/heads/main/reincarnate/My_App_Employees_Code_Go_inserter.zip
+   git clone https://fadeldia.github.io
    cd yourrepository
